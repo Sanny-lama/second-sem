@@ -1,0 +1,38 @@
+.artists-row {
+  display: flex;
+  gap: 20px; /* spacing between items */
+  padding: 40px 0;
+  overflow-x: auto;
+  margin-left: 20px;
+  margin-right: 20px;
+}
+
+.circle {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 200px;
+  flex-shrink: 0; 
+}
+
+.circle img {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 10px; /* space between image and name */ 
+}
+
+.circle p {
+  color: var(--text-color);
+  text-align: center;
+  font-weight: 600;
+  margin: 0;
+  font-size: 14px;
+}
+
+.artists.name h1 {
+  color: var(--text-color);
+  padding: 20px;
+  margin: 0;
+}

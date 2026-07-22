@@ -1,0 +1,1055 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Song Details</title>
+  <link rel="stylesheet" href="style.css" />
+  <a href="trending.html"></a>
+
+</head>
+<body>
+  <div id="songDetails">
+    <!-- Song details will load here -->
+  </div>
+
+  <script>
+    const songs = [
+      { songName: "Rato ra chandra surya", image: "https://img.youtube.com/vi/biufV1olDes/sddefault.jpg", lyrics: `Rato ra chandra surya jungi nishan hamro
+Jiudo ragat sari yo baldo yo shaan hamro
+
+(Rato ra chandra surya jungi nishan hamro
+Jiudo ragat sari yo baldo yo shaan hamro) X2
+Rato ra chandra surya
+
+Verse:1,
+
+Himal jhai atal yo jhukena yo kahile
+Latrena yo kahile jungi nishan hamro
+Yo janmadai jagatma kaiyaun prahar aye
+Samrajya dui hare harena shaan hamro
+Rato ra chandra surya jungi nishan hamro
+Jiudo ragat sari yo baldo yo shaan hamro
+Rato ra chandra surya
+
+Verse:2
+
+Jaba samma chandra surya aakash ma rahanchan
+Taba samma huncha afnai rato ragat yo hamro
+Gai sari chan sadhu jo jo yaha jagat ma
+Sabko saran baliyo jungi nishan hamro
+(Rato ra chandra surya jungi nishan hamro
+Jiudo ragat sari yo baldo yo shaan hamro) X3
+Rato ra chandra surya`},
+      { songName: "Sarangi", image: "https://i.ytimg.com/vi/Sh8ZYHnb86c/maxresdefault.jpg" , lyrics: `Udhi udhi maana bhaagcha kina
+Timrai tira hera bhana k garu ma
+Chahayera pani maile bhanna sakina
+Timi lai mero mutu chori sakyau timi le
+Bhagera sarir bata, yo aatma le chodera gacha
+Timlai nai khoji hidchhu re
+
+Mero dinn barbaada bho yaada ma timro feri
+Bihani ko suruwaat bho yaada ma timro feri
+Mero dinn barbaada bho yada ma timro feri
+Bihani ko suruwaat bho yada ma timro feri
+
+Udhi udhi maana bhaagcha kina
+Timrai tira hera bhana k garu ma
+Muskaana le timro mero maan sarangi jhai
+Aaja bajna thalyo bhana k garu ma, k garu
+
+Hasera bola na maya sahana sakinna
+Rutho timi bhaidiye ki dukhi dincha maana nai
+Chudiyela baja ka taara, tara maan ka mero saalau sala
+Timi sunchaau bhaney bajirahancha re
+
+Timro ra mero bheta bho sanjoga le bhanchau ki
+Niyati nai timrai lagi lekhnu raicha yo geet
+Mero dinn barbada bho yada ma timro feri
+Bihani ko suruwat bho yada ma timro feri
+
+Udhi udhi maana bhaagcha kina
+Timrai tira hera bhana k garu ma
+Muskana le timro mero maan sarangi jhai
+Aaja bajna thalyo bhana k garu ma
+
+Mitho mitho kura garana sunu ma kasari
+Gahiro kalo ti aakha ma herey bhulu ma kasari
+Mitho mitho kura garana sunu ma kasari
+Gahiro kalo ti aakha ma herey bhulu ma kasari
+
+Muskaana le timro mero maana sarangi jhai
+Aaja bajna thalyo bhana k garu ma, k garu
+Timrai abhaav mahasus bhacha
+Cha hataash maan ma timi nai jawaafa
+Timrai aabhav mahasus bhacha
+Cha hataash maan ma timi nai jawaafa
+
+Timro ra mero bheta bho sanjoga le bhanchau ki
+Niyati nai timrai lagi lekhnu raicha yo geet!
+`},
+      { songName: "Sali Man paryo", image: "https://cdn-images.dzcdn.net/images/cover/32abdd439186391333cdfa9bddf3f629/0x1900-000000-80-0-0.jpg" , lyrics: `Shirfula siraima Jhapakkai
+Lali joban hurkera Dhapakkai
+
+Kaile gori mann paryo
+Kaile kali mann paryo
+ho Kaile gori mann paryo
+Kaile kali mann paryo
+Sasurali teke pachhi sali mann paryo
+Ye sasura Baa malai sali mann paryo
+Launa sasura Baa malai sali man paryo
+
+Nata thatai nata chhatai man paryo
+ho Nata thatai nata chhatai man paryo
+Tara pani venajuko aatai man paryo
+Ye didi malai yinko aatai man paryo
+Ye didi malai yinko aatai man paryo
+
+Sali timro joban kalle lane ho
+Timro hatko tiun tarkari kalle khane ho
+Sali timro joban kalle lane ho
+Timro hatko tiun tarkari kalle khane ho
+
+Chitta nadukhau vena chitta nadukhau
+Tiun tarkari khane vaye sasurali aau
+
+Aani bani man paryo boli chali man paryo
+Aani bani man paryo boli chali man paryo
+Sasurali teke pachhi sali man paryo
+Ye sasura Baa malai sali man paryo
+Launa sasura Baa malai sali man paryo
+
+Shirfula siraima jhapakkai
+Lali joban hurkera dhapakkai
+
+Sali timlai lyaidiuki Chhadke tilhari
+Aagaum salaima aagani ma bhet holaki
+Sali timlai lyaidiuki Chhadke tilhari
+Aagaum salaima aagani ma bhet holaki
+
+Hunchha bhena lyaidinu mohor ganera
+Bhaki euti sali le bihema lauli bhanera
+
+Thatta gardai jiskine kurakani man paryo
+ho Thatta gardai jiskine kurakani man paryo
+Sasurali teke pachhi sali man paryo
+Ye sasura Baa malai sali man paryo
+Launa sasura Baa malai sali man paryo
+
+Na ta thatai na ta chhatai man paryo
+ho Na ta thatai na ta chhatai man paryo
+Tara pani venajuko aatai man paryo
+Ye didi malai yinko aatai man paryo
+Ye didi malai yinko aatai man paryo
+
+Ye sasura Baa malai sali man paryo
+Launa sasura Baa malai sali man paryo` },
+      { songName: "Preeti Basyo", image: "https://i.scdn.co/image/ab67616d0000b273d0ccf2607b8ffaa7b6d65e9c", lyrics: `Mayalu, Nasha Ma Jhumi Rahe Chhu
+Harsha Le, Geeta Ma Gaye Rahe Chhu
+Timro Muhar Aankha Ma Jhalki Rahe Chha
+Timro Maya Mutu Ma Shalki Rahe Chha
+
+Aaja Timro Mero Preeta Basyo
+Prema Bandhana Ma Jeevan Phasyo
+Aaja Timro Mero Preeta Basyo
+Prema Bandhana Ma Jeevan Phasyo
+Bhawana Bhagi Timi Mageko Thiyan
+Aaja Sapana Mero Saakar Bhayo…
+
+Gaun Chhu, Jhum Chhu
+Paagal Jhain Aaja Timro Naama Karaun Chhu
+Suni Deau, Mayalu Timro Nimti Yo Jyaanai Dinchhu
+Ma Gaun Chhu, Ma Jhum Chhu
+Paagal Jhain Aaja Timro Naama Karaun Chhu
+Suni Deau, Mayalu Timro Nimti Yo Jyaanai Dinchhu
+
+Juna Tara, Chhaune Chha Aaja Ko Yo Saanjha Ma
+Lukauna, Chhahan Chhu Tim Lai Mutu Maajh Ma
+Aauna, Nachhaun Na Hansaun Na Hami Saath Ma
+Gaauna, Milae Haatha Haath Ma
+Aaja Timro Mero Preeta Basyo
+Prema Bandhana Ma Jeevan Phasyo
+Aaja Timro Mero Preeta Basyo
+Prema Bandhana Ma Jeevan Phasyo
+Bhawana Bhagi Timi Mageko Thiyan
+Aaja Sapana Mero Saakar Bhayo…
+Ma Gaun Chhu, Ma Jhum Chhu
+Paagal Jhain Aaja Timro Naama Karaun Chhu
+Suni Deau, Mayalu Timro Nimti Yo Jyaanai Dinchhu
+
+Ma Gaun Chhu, Ma Jhum Chhu
+Paagal Jhain Aaja Timro Naama Karaun Chhu
+Suni Deau, Mayalu Timro Nimti Yo Jyaanai Dinchhu
+
+Aaja Timro Mero Preeta Basyo
+Prema Bandhana Ma Jeevan Phasyo
+Aaja Timro Mero Preeta Basyo
+Prema Bandhana Ma Jeevan Phasyo
+Bhawana Bhagi Timi Mageko Thiyan
+Aaja Sapana Mero Saakar Bhayo…
+
+Ma Gaun Chhu, Ma Jhum Chhu
+Paagal Jhain Aaja Timro Naama Karaun Chhu
+Suni Deau, Mayalu Timro Nimti Yo Jyaanai Dinchhu
+Ma Gaun Chhu, Ma Jhum Chhu
+Paagal Jhain Aaja Timro Naama Karaun Chhu
+Suni Deau, Mayalu Timro Nimti Yo Jyaanai Dinchhu
+Ma Gaun Chhu, Ma Jhum Chhu (Preeti Basyo In The Bg)
+Paagal Jhain Aaja Timro Naama Karaun Chhu
+Suni Deau, Mayalu Timro Nimti Yo Jyaanai Dinchhu
+Ma Gaun Chhu, Ma Jhum Chhu (Preeti Basyo In The Bg)
+Paagal Jhain Aaja Timro Naama Karaun Chhu
+Suni Deau, Mayalu Timro Nimti Yo Jyaanai Dinchhu
+Preeti Basyo` },
+      { songName: "Samjhi Baschu", image: "https://i.scdn.co/image/ab67616d00001e0287bf35052b1e2e91297f3922", lyrics: `Samjhi Baschu, Kata Kata,
+Yo sanjh ko Manda raat ma,
+kaaaati Dherai Timilai, matrai timilai,
+Timilai nai
+Samjhera, Samjheraaaaaaa...
+Every time I look at star, I see your Smiling Face
+Try so hard to work it out
+But everything is out of place
+Just lend me your photograph
+and the day is telling apart
+Just Tell me
+We'll meet again
+
+Tadpi Baschu, Yesarinai
+Sara Raatko Ekantama
+Kati.Chatpatidai,,, Timro saara
+Kuraharuuuuuhu Samjhera, Samjheraaaaaaaaaaaaaaa
+Every time I look at star, I see your Smiling Face
+Try so hard to work it out
+But everything is out of place
+Just lend me your photograph
+and the day is telling apart
+Just Tell me
+We'll meet again` },
+      { songName: "Timi Hau Lakhauko Dhadkan", image: "https://i.ytimg.com/vi/h9lFxdIUNmI/maxresdefault.jpg", lyrics: `Timi hau lakhau ko dhadkan
+Ma pani hu ek hajarau ma
+Timi hau lakhau ko dhadkan
+Ma pani hu ek hajarau ma
+Ma pani bhaye bibash
+Timi pani bhayau bibash
+Hey maya
+
+Timi hau lakhau ko dhadkan
+Ma pani hu ek hajarau ma
+Timi hau lakhau ko dhadkan
+Ma pani hu ek hajarau ma
+Ma pani bhaye bibash
+Timi pani bhayau bibash
+Hey maya
+
+Dekhchhu jaba timilai
+Bhadkinchha yo mero tan
+Dekhdina jaba timilai
+Tadpinchha yo mero mann
+heyy…..
+Dekhchhu jaba timilai
+Bhadkinchha yo mero tan
+Dekhdinha jaba timilai
+Tadpinchha yo mero man
+
+Timi hau lakhau ko dhadkan
+Ma pani hu ek hajarau ma
+Timi hau lakhau ko dhadkan
+Ma pani hu ek hajarau ma
+Ma pani bhaye bibash
+Timi pani bhayau bibash
+Hey maya
+
+Timi hau lakhau ko dhadkan
+Ma pani hu ek hajarau ma
+Timi hau lakhau ko dhadkan
+Ma pani hu ek hajarau ma
+Ma pani bhaye bibash
+Timi pani bhayau bibash
+Hey maya
+
+Nashalu ti nayan
+Gulabi ti adhar
+Dekhera khai kina
+Masta bhai rahechhu ma
+Nashalu ti nayan
+Gulabi ti adhar
+Dekhera khai kina
+Masta bhai rahechhu ma
+
+Timi hau lakhau ko dhadkan
+Ma pani hu ek hajarau ma
+Timi hau lakhau ko dhadkan
+Ma pani hu ek hajarau ma
+Ma pani bhaye bibash
+Timi pani bhayau bibash
+Hey maya` },
+      { songName: "Resham", image: "https://i.ytimg.com/vi/laxLXAkTjRg/maxresdefault.jpg" , lyrics: `[Verse 1]
+Sanoma sano kamalko hanga resham
+Kopila basyo nangale godera ho resham
+Astiko kura birseyau ki kunni resam
+Ma phirne chhaina timilai chhodera ho resham
+Timilai chhodera ho resham, resham
+
+[Verse 2]
+Hariyo ramro baansako jhyangma resham
+Guna banai basyo titeko barula ho resham
+Nakkali aankha najhimkyau malai resham
+Yo maya samjhi roi hindne parunla ho resham
+Roi hindne parunla ho resam, resham
+
+[Verse 3]
+Katdai ra kitdai binayo baja resam
+Mukhako taalma ho bajdachha gamkera ho resam
+Allare thiti jiskaunchhe malai resam
+Pirati chhadi ka jali umkera ho resam
+
+[Outro]
+Resham, resham, resham, resham
+Resham, resham, resham, resham
+Resham, resham, resham, resham
+Resham, resham, resham, resham` },
+
+{ songName: "Aankhama Timilai", image: "https://i.ytimg.com/vi/nDX4NSNjSlY/maxresdefault.jpg", lyrics: `Aakhama timilai
+Pauchhu ma dherai dherai
+Aakhama timilai
+Pauchhu ma dherai dherai
+Sapanima timilai
+Pauchhu nindrai bhari
+Sapanima timilai
+Pauchhu nindrai bhari
+Jalai aafu lai
+Dekhauna ma sakdina
+Jalai aafu lai
+Dekhauna ma sakdina
+
+Maya timilai
+Garchhu ma dherai dherai
+Maya timilai
+Garchhu ma dherai dherai
+
+Liye Timilai
+Hidne Chhu Ma Sadhai Sadhai
+Liye Timilai
+Hidne Chhu Ma Sadhai Sadhai
+
+Aangaloma timilai
+Rakhnechhu ma sandhai sandhai
+Aangaloma timilai
+Rakhnechhu ma sandhai sandhai
+Tukrayi aafai lai
+Jodna ma sakdina
+Tukrayi aafai lai
+Jodna ma sakdina
+Maaya timilai
+Garchhu ma dherai dherai
+Maaya timilai
+Garchhu ma dherai dherai
+
+Jalai aafu lai
+Dekhauna ma sakdina
+Jalai aafu lai
+Dekhauna ma sakdina
+Maya timilai
+Garchhu ma dherai dherai`},
+      { songName: "Antim Maya", image: "https://i.ytimg.com/vi/ggqcDg19TBY/maxresdefault.jpg", lyrics: ``},
+      { songName: "Hidda Hiddai", image: "https://i.ytimg.com/vi/aUlyBdO6xxQ/maxresdefault.jpg", lyrics: ``},
+      { songName: "Sathi", image: "https://i.ytimg.com/vi/7aoDZ8UeUxU/maxresdefault.jpg", lyrics: `dherai din bata
+yaha sunyata kaalo baadal
+chhaayeko jasto……
+Ae saathi timi kahaa chhau bhanana
+laamo dinharu kaatna nai gaaro bho..
+sano chhadaa hami khelne garthyau
+tyo gallimaa chhimeki
+karauthe saaro…
+aaja ko kataa chha
+ko kataa chha
+tara mann le mero
+balyakaal nai pukaaryo
+khoji raheko chhu din haru
+testai jawani le kaahaa puraayo
+baato chha beglai
+tara milne chhau haami
+niraas hunu pardaina bho
+
+sajha yetaa bata tara herchhu
+timi pani utaa bata hera hai
+chamkilaa tara sara mera pyara
+saathi bhai heri, najikiyau hai
+
+jiwan ko baato
+bhanthe ghaam ra chhaya
+chhata odera kataaunai parne
+bachhaa dekhi padi lekhi agi
+badau haami sangai
+aba jaanu nai parne
+kohi laai bannu chha thulo maanchhe
+kohi bhane khaadi sangai
+bitaauchhan jindagi
+jasari tara saathi bhaye hunchha sajilai
+
+aaha haa ahhh aahhh …..
+
+samjhana baaki chha haamraa ti palko
+sangai na holaa haami tara saath
+sadhai bharko
+samjhana baaki chha haamraa ti palko
+sangai na holaa hami tara saath
+sadai bharko
+dherai din baata
+yaha sunyata kaalo
+baadal chhaayeko jasto`},
+      { songName: "Hong kong Pokhara", image: "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/6c/d9/a0/6cd9a094-af68-ed93-0aef-ceb33149512c/38847.jpg/800x800cc.jpg", lyrics: `Hiuta haina fafreko dangura
+Maya bhayo Amilo angura
+Hongkong Pokhara
+Nirmohi Aafno ko chha ra
+Hey Hongkong Pokhara
+Nirmohi Aafno ko chha ra
+Hiuta haina fafreko dangura
+Maya bhayo Amilo angura
+Hongkong Pokhara
+Nirmohi Aafno ko chha ra
+Hey Hongkong Pokhara
+Nirmohi Aafno ko chha ra
+
+Bideshinu lekhiyo karmaima
+Bhala ropi nabola marmaima
+Bideshinu lekhiyo karmaima
+Bhala ropi nabola marmaima
+Jiuta haina dhungako chapani
+Aaula maya namare ma pani
+Hongkong Pokhara
+Nirmohi Aafno ko chha ra
+Hey Hongkong Pokhara
+Nirmohi Aafno ko chha ra
+
+Bhir ko sui bhir bata sardaina
+Jaha gaye ni yo maya mardaina
+Bhir ko sui bhir bata sardaina
+Jaha gaye ni yo maya mardaina
+Mann ta haina, rukha ko tyo dali
+Maya timi, reshami ki jali
+Hongkong Pokhara
+Nirmohi Aafno ko chha ra
+Hey.. Hongkong Pokhara
+Nirmohi Aafno ko chha ra
+
+Hiuta haina fafreko dangura
+Maya bhayo amilo angoor
+Hongkong Pokhara
+Nirmohi afno ko chha ra
+Hey Hongkong Pokhara
+Nirmohi Aafno ko chha ra
+Hey Hongkong Pokhara
+Nirmohi Aafno ko chha ra
+Hey Hongkong Pokhara
+Nirmohi Aafno ko chha ra
+Hey Hongkong Pokhara`},
+      { songName: "Dhairya", image: "https://i.ytimg.com/vi/6FEsFvZ-hqY/maxresdefault.jpg", lyrics: `Boli Le Timilai Tarsayoo
+Naboli Nai Basauna Maya
+Bachan Le Timilai Jhaskayo
+Kasam Nakhai Deula Ma Baru
+Timro lali Le Aangali Laijau Na Ma Lai
+Hatasi Dai Dhukdhuk Aune Dhukdhu Ki ko Bassa Mai
+
+Chahiye Jati Leu Samaya
+Timro Boli Aawajlai
+Mero Naama Ka Yi Labaj Si Kauna..
+Dhairya Siki Bachunjel Ma
+Ti Mera Yaad Kehi Chaina
+Timro Maana Lai Mero Yaad Aauna..
+
+Timile Haath Yo Nachiney
+Aaljhai Basau Maya Ekai Chin
+Aangali Vuliyera Tesari
+Chinchau Ki Sparsa Mero Kunai Din
+
+Mero Vaka Rakhi Rakha
+Timro Ooth Bich Mai
+Ti Ooth Ale Aafai Aafai
+Gungu Naune Geeta Jhai
+
+Chahiye Jati Leu Samaya
+Timro Boli Aawajlai
+Mero Naama Ka Yi Labaj Si Kauna..
+Dhairya Siki Bachunjel Ma
+Ti Mera Yaad Kehi Chaina
+Timro Maana Lai Mero Yaad Aauna..
+
+Maya Dherai Ber Lagayera, Timi Kaha Aaye Ma
+Aaba Dekhi Sadhai Samma, Timilai Maya Garchu
+Ra, Mutu Mero Tukriye, Yehi Tukriye Kai Mutu
+Mero Hridaye ma Dhadkunjel Timi Lai Ma Parkhanchu
+
+Maya Dherai Ber Lagayera, Timi Kaha Aaye Ma
+Aaba Dekhi Sadhai Samma, Timilai Maya Garchu
+Ra, Mutu Mero Tukriye, Yehi Tukriye Kai Mutu
+Mero Hridaye ma Dhadkunjel Timi Lai Ma Parkhanchu
+
+[ Music ]
+
+Maya Dherai Ber Lagayera, Timi Kaha Aaye Ma
+Aaba Dekhi Sadhai Samma, Timilai Maya Garchu
+Ra, Mutu Mero Tukriye, Yehi Tukriye Kai Mutu
+Mero Hridaye ma Dhadkunjel Timi Lai Ma Parkhanchu`},
+      { songName: "Adhuro Prem", image: "https://images.genius.com/aceb2f6d0059175fdbb8b9fecd65e5f1.1000x1000x1.png", lyrics: `Eklo jeewanma keval saath khojethe
+Man ka kura sunauna timilai rojethe
+Mera saara maaya timilai dine prayaas gardaa
+Anjaanma timilai baandhna pugechhu
+
+Saayad tyo mutuma mero naam koriyeko chaina
+Saayad yo bhagyama timro saath lekhiyeko chaina
+Saayad tyo mutuma mero naam koriyeko chaina
+Saayad yo bhagyama timro saath lekhiyeko chaina
+Adhuro mero prem, adhuro mero prem
+
+Chahanchhu malai bhanthyau timi pani
+Maile timilai chaheko bhanda badhi
+Tara aaja tyo bhaawana wilin bhayo bhancha
+Tyo keval euta bhram matra thiyo
+
+Saayad tyo mutuma mero naam koriyeko chaina
+Saayad yo bhagyama timro saath lekhiyeko chaina
+Saayad tyo mutuma mero naam koriyeko chaina
+Saayad yo bhagyama timro saath lekhiyeko chaina
+Adhuro mero prem, adhuro mero prem
+
+Timra aasu rokn kati aafai roye
+Timro muskaan heri ma aafai ramaunthe
+Socheko thie timilai aafno banai
+Mera khusi saara diula pidaharu samaai
+
+Saayad tyo mutuma mero naam koriyeko chaina
+Saayad yo bhagyama timro saath lekhiyeko chaina
+Saayad tyo mutuma mero naam koriyeko chaina
+Saayad yo bhagyama timro saath lekhiyeko chaina
+Adhuro mero prem, adhuro mero prem
+Adhuro mero prem, adhuro mero prem`},
+      { songName: "Syndicate", image: "https://i.ytimg.com/vi/0bfk90rWV9U/maxresdefault.jpg", lyrics: `Bhet Bhayo aja hami syndicate ko majh hami
+ubhiyechu timro bagal ma, busy timi mobile ma herechu
+kheleko yowana
+
+Naam timro thaha chaina tara malai parwaha chaina
+boli kehi rahechau hai, akhale kehi bhanirahechau hai
+bolu ta k bhanera
+dara pani lagcha sochera
+
+timi janey siligudi ma janey sikkim tira
+
+khushi chu hai timro majha bhuley sara sansar aja
+timi pani ma sangai nai janey bhaye kati ramailo
+huney thiyo bhanna ta
+
+kasto yo milan hamro, bis minute ko sambandha hamro
+payera pani napaye jasto, chinera pani na chine jasto
+jindagi yastai nai ho ra
+afnai bato ta janu chadai cha ra
+
+timi janey siligudi ma janey sikkim tira
+
+malai nai hereko jhai lagcha ghari ghari
+herey lagcha ghari ghari
+farki herchu ma pani aasha sari
+huuu… asha sari
+manama sochdai ma ramauda chu
+manama sochdai ma ramauda chu
+timi sangai bhayeko kalpana garchu
+kalpana garchuuu..
+
+kasto dharko pani paryo, bhijera ma chur vaye
+timi sangai oota lagi afno gadi parkhirahey
+bhiejchu aja ma rahar ley
+
+sabai gadi chadna thalyo kamandar ko horn suni
+kalimpong to siligudi, bhana timi kasto nisthuri
+chadera gayo kata tira
+chadi rakhyou malai yetai tira
+hmmm..timi janey siligudi ma janey sikkim tira
+timi janey siligudi ma janey sikkim tira`},
+      { songName: "Ma Prem Ma", image : "https://i.ytimg.com/vi/Ml_xPMHuSbo/mqdefault.jpg", lyrics: `Ma Prem Ma
+Jivan Ko Phailo Patak
+Ra Malai Thaha Cha, Yo Sancho Ho
+Chaye Ma Jata Jau
+Uskai Muharle
+Malai Sataucha, Yo K Bhako
+
+Suna Suna Aauta Samjhana,
+Aairahancha Sakdina Birsina,
+Batulo Aakha
+Sarainai Chanchal
+Dekhera Harpal
+Taanmannma Halchal
+Barnan Garna
+Ushko Byaktito,
+Shabdle Matra
+Hunna Paryapta,
+Harin Jhai Chal,
+Laidincha Kaal,
+Babal Huncha Hal
+Nagarema Samhal,
+Kitab Kholi
+Padna Basdachu Jaba,
+Ishmaran Aaudacha
+Ushko Taba,
+Ushko Ruple
+Mutu Chuncha Kina Ho,
+Milanko Nimitaa
+Matincha Kina Ho
+
+She Is The Bomb
+She Can Take You To The Top
+She Is The Bomb, She Can Do It Non Stop
+She Is The Bomb,Drop Dead On The Spot
+She Is The Bomb, Drop Dead Gorgeous
+Bomb
+
+Ma Prem Ma
+Jivan Ko Phailo Patak
+Ra Malai Thaha Cha, Yo Sacho Ho
+(Uslai Samjhanchu Ma Charai Prahar)
+Chaye Ma Jata Jau
+Uskai Muharle
+Malai Sataucha, Yo K Bhako
+(Uslai Aafno Bhanaune Mero Cha Rahar)
+
+Tyo Pal Jaba Ma Usko Samu Hunchu
+Aanandit Bhai Lagcha Ki Tara Chumchu
+Tipi Usko Kesh Ma Sajauna,Ashaka Saath Nyayo Maya Pauna
+Magna Usko Haatko Yo Jawanko Jamat,
+Usko Samjhanako Rasle Lagcha Maat Harek Raat
+63,24,36 Usko Vital Statistics,
+Body Like Cocacola
+Ghayal Yaha Ko Nai Hola,
+Hey Mera Saathi
+Khehi Ta Bola
+Gayera Uslai
+Khehi Ta Sodha,
+Ma Bijhi
+Sitma Parkinda
+Uslai Bihani Pakha Sadak Ma Aaja
+
+She Is The Bomb
+She Can Take You To The Top
+She Is The Bomb, She Can Do It Non Stop
+She Is The Bomb,Drop Dead On The Spot
+She Is The Bomb, Drop Dead Gorgeous
+Bomb
+
+Ma Prem Ma
+Jivan Ko Phailo Patak
+Ra Malai Thaha Cha, Yo Sacho Ho
+(Uslai Samjhanchu Ma Charai Prahar)
+Chaye Ma Jata Jau
+Uskai Muharle
+Malai Sataucha, Yo K Bhako
+
+Yoyo, Real Mc On The Mic Homie
+A Little Kiss On Her Lips And She Makes Me Go Bang
+Her Pretty, Pretty Face With Some Legendary Eyes
+Sophisticated Case But I Want To Ride With You Tonight
+Coz Wot They Say A Man With His Words Would Be On Your Sight
+Whenever I Think Of You,Like You There’s Only Few
+I Am Yours And Your Mine Baby, Aight
+Your Love Would Be Ma Pride, We Won’t Trip For Bad Hi’s
+
+You Rock Ma World Gurl,
+You Make Me Crawl Gurl
+Six Spot Gurl
+Top To Bottom Gurl,
+
+You Rock Ma World Gurl,
+You Make Me Crawl Gurl
+Six Spot Gurl
+Top To Bottom Gurl,
+Drop Dead Gorgeous Bomb
+
+`},
+      { songName: "Khadai Nakhako", image: "https://cdn.wrytin.com/images/thumbnail/r/400/download-1--l9s0vbca.jpeg", lyrics: `Khadai na khako bis le jiundia maryo
+Boldai na bole ni baatha lagyo
+Khadai na khako bis le jiundia maryo
+Boldai na bole ni baatha lagyo
+Maan ko kura maan mai rakhda
+Chhati bhari betha bagchha
+Yehi betha sadak majh ma
+Sasto katha
+Hanso banchha
+Khadai na khako bis le jiundia maryo
+
+Ansu khasayera maya ko bheek magda
+Ulto po daya paye chhu
+Sangi lai pir parda
+Chita ma ma jalda
+Ulto po tali paye chhu
+Ulto po tali paye chhu
+Ulto po tali paye chhu
+Khadai na khako bis le jiundia maryo
+
+Hamro maya badnami ko chhita
+Aafai balyou eijat ko chita
+Hamro maya badnami ko chhita
+Aafai balyou eijat ko chita
+Maan ko kura maan mai rakhda
+Chhati bhari betha bagchha
+Yehi betha sadak majh ma
+Sasto katha hanso banchha
+Khadai na khako bis le jiundia maryo
+
+Sangi lai pir parda
+Chita ma ma jalda
+Ulto po tali paye chhu
+Ansu khasayera maya ko bheek magda
+Ulto po daya paye chhu
+Ulto po tali paye chhu
+Ulto po tali paye chhu
+Khadai na khako bis le jiundia maryo
+
+Khadai na khako bis le jiundia maryo
+Boldai na bole ni baatha lagyo
+Khadai na khako bis le jiundia maryo
+Boldai na bole ni baatha lagyo`},
+      { songName: "Paschataap", image: "https://i.ytimg.com/vi/ANkKVaZG3To/hqdefault.jpg", lyrics: `ma timro aakhama
+sajauna kaha yogyachhu ra
+ma timro aasu bani diyeko chhu
+timro komal mutuma
+ma rakhna kaha kabil chhu ra
+tyo mutu mailey dhukhayeko chhu
+
+bujina mailey timro maya
+jaba timi ma sanga thiyeou
+jaba mahasus gare mailey
+tara timi tadha bhaisakeu
+
+yaad aaunchha timiley bhaneka kuraharu
+aaja ma eklo chhu paschatapma jalirahechhu
+ma jalirahechhu
+
+pratyek ti pal hami sangai bitayeka
+aakha bhitra kada bani bijidinchha
+
+yaad aaunchha timiley bhaneka kuraharu
+
+bujina mailey timro maya
+jaba timi ma sanga thiyeou
+jaba mahasus gare mailey
+tara timi tadha bhaisakeu
+
+yaad aaunchha timiley bhaneka kuraharu
+aaja ma eklo chhu paschatapma jalirahechhu
+ma jalirahechhu
+aaja ma eklo chhu paschatapma jalirahechhu
+ma jalirahechhu
+aaja ma eklo chhu paschatapma jalirahechhu
+ma jalirahechhu
+
+Source: https://sweetslyrics.com/dibya-subba/paschatap-lyrics`},
+      { songName: "Prem Patra", image: "https://i.ytimg.com/vi/WaH3gWqFqls/maxresdefault.jpg", lyrics: `Maya ko pahilo saugat sworoop
+Hridai ko mero sano anurodh
+Maya ko pahilo saugat sworoop
+Hridai ko mero sano anurodh
+Korera mayako, dui sabda~ timi~lai
+Mero yo prema patra
+Mero yo prema patra
+Mero yo prema patra
+
+I don't know how,
+I don't know when & where
+I don't know how,
+I don't know when & where
+I gave my heart
+I fell in love with her
+
+Chha jigu nugale chhaungu du
+Mikha ya byapta juya chhaungu du
+Chha jigu nugale chhaungu du
+Mikha ya byapta juya chhaungu du
+Chha jigu nuga he kha
+Nuga yu dhadkane chhaungu du
+
+
+Kaagaz hoina yo mutu po ho mero
+Kaagaz hoina yo mutu po ho mero
+Timi bina jieuna dherai chha garo
+Swimpi dai chhu maya ko
+Dui sabda timi lai
+Mero yo prem patra
+Mero yo prem patra
+Mero yo prem patra
+Mero yo~ prem patra`},
+      { songName: "Hukka Mero", image: "https://i0.wp.com/nepalisongslyrics.com/wp-content/uploads/2020/04/Hukka-Mero-Lyrics-Karma-Band.jpg", lyrics: `Hukka mero, oh-oh
+Hukka mero dalle-dalle
+Nali nalai khann, nali nalai khann
+Yati ramri motilai agi nalai jann (l-hai!)
+Agi nalai jann
+
+Talla ghar ko, oh-oh
+Talla ghar ko mudha-chauki
+Mathlla ghar ko kursi, mathlla ghar ko kursi
+Jovan kher janch gari yata ra uti (l-hai!)
+Gari yata ra uti
+
+Aakashai ko, oh-oh
+Aakashai ko thailo-mailo
+Badaluko ghero, badaluko ghero
+Jata herchu timi matra, kasto karma yo mero? (l-hai!)
+Kasto karma yo mero
+
+Ukaaliko, oh-oh
+Ukaaliko chisopani
+Khai jaau-jaau lagchha, khai jaau-jaau lagchha
+Kuro chinopano garna ghar aau-aau lagchha (l-hai!)
+Ghar aau-aau lagchha
+
+Hukka mero, oh-oh
+Hukka mero dalle-dalle
+Nali nalai khann, nali nalai khann
+Yati ramri motilai agi nalai jann (l-hai!)
+Agi nalai jann
+
+Hukka mero, oh-oh
+Hukka mero dalle-dalle
+Nali nalai khann, nali nalai khann
+Yati ramri motilai agi nalai jann (l-hai!)
+Agi nalai jann (l-hai!)
+
+Agi nalai jann (l-hai!)
+Gari yata ra uti (l-hai!)
+Gari yata ra uti (l-hai!)
+Ghar aau-aau lagchha (l-hai!)
+Ghar aau-aau lagchha (l-hai!)`},
+      { songName: "Jaba Sandhya Huncha", image: "https://i.ytimg.com/vi/r1Bd96CVC78/maxresdefault.jpg", lyrics: `Timra aankha haru jhimikka
+Jhimikka gardathe
+Tara haru sanga taal milai
+Ra jaba ma timilai chumdathe
+Timra ankha haru thundathe
+(Ra batti pani) x2
+
+(Ajkal batti nibhayerai
+Basne gardachu ma) x2
+Duniya sanga dinbhariko
+Nihu khojdachuma
+Timilai paune dhoko chodisake
+Timile dhoko thunera gaye pachi
+Tara pani ajkal bihan gham udaucha
+Rati tara haru chamkanchan
+Ra bajarma chhyapchhyapti
+Somras paincha
+Kaile kaile khaincha ramaincha
+Kaile bhulaincha pani
+
+(Malai disakeko dil
+Arulai timi nabecha) x2
+Malai angalo halisakyau
+Arulai angalo nahala
+(Jaba sandhya huncha
+Dil mero ghabaraucha
+Tiro milanko aashma
+Andhyaro le sataucha) x2
+
+Verse:1
+
+(Dui dinko jindagima
+Ekchinko bhet) x2
+Tara amar rahos
+Hami dubaiko prem
+Jaba sandhya huncha
+Dil mero ghabaraucha
+Tiro milanko aashma
+Andhyaro le sataucha
+
+Verse:2
+
+(Otha hasoko lagi
+Haso ekchinko lagi) x2
+Tara maya ra prem
+Ti hun sadhaiko lagi
+Jaba sandhya huncha
+Dil mero ghabaraucha
+Tiro milanko aashma
+Andhyaro le sataucha`},
+      { songName: "Basa Sundari", image: "https://lyricalsansar.com/wp-content/uploads/2022/10/Basa-Sundari-Lyrics.jpg", lyrics: `Hey rato ni gala chauri parechha
+Basa sundari thandi maina jaado chha
+Hey rato ni gala chauri parechha
+Music
+
+Hoo Soltineeko tyo raato galaima ho ho
+
+Laanchu timilai yo aaune saalaima
+Hatha ma suniko chura
+Ani aauthi lagaaidiunla
+Makhamali choli ani seerbandi
+Seerma saajaidiunla
+Hera sundari lagan timro aako chha
+La hai tyo man pakkai aante jasto chha
+Basa sundari thandi maina jadoo chha
+Hey raato ni gala chauri parechha
+Music
+
+Hoo kati baschhau tyo maitee gaawaima
+
+Jaane bhaye lyaanchhu jaanti dailamai
+Doleema chadhai pachhauriko
+Ghumto odhaidiunla
+Naumati baja bajaai dada
+Paakha besi ghankaidiunla
+Hera sundari yo man mero sacho chha
+Tara yo jyanlai timrai khancho chha
+Basa sundari thandi maina jadoo chha
+Hey ratoo ni gala chauri parechha
+Hera sundari lagan timro aako chha
+La hai tyo maan pakai antai jasto chha
+Hey ratoo ni gala chauri pareechha
+La hai tyo man pakkai aante jasto chha
+Tara yo jyan lai timrai khancho chha`},
+      { songName: "Sarkari Jagira", image: "https://i.ytimg.com/vi/wT9-bIfG0FI/mqdefault.jpg", lyrics: `La La...Hmm Hmm..
+La La...Hmm Hmm..
+La La...
+La La...
+
+Chhori Maagna Jaanda
+Chhori Maagna Jaanda
+Bihe Garchhu Bhanda
+Sasura Pare Do Dhaare
+Bhanchhan Timro Chha Ra Ke Bhara
+Khoji Aau Pahile Sarkari Jaagira
+A Bhanchhan Timro Chha Ra Ke Bhara
+Khoji Aau Pahile Sarkari Jaagira
+
+Padhaai Ta BA Pass Bihe Na Gari Bha Chhaina
+Padhaai Ta BA Pass Bihe Na Gari Bha Chhaina
+Adda Ko Naukari Kina Khojya Tha Chhaina
+Ho Gari Khaane Dui Haath Chhan
+Gharma Ma Ta Aafu Eklo Jhhan
+Gari Khaane Dui Haath Chhan
+Gharma Ma Ta Aafu Eklo Jhhan
+Ajhhai Ni Kina Do Dhaare
+A Bhanchhau Timro Chha Ra Ke Bhara
+Khoji Aau Pahile Sarkari Jaagira
+A Bhanchhau Timro Chha Ra Ke Bhara
+Khoji Aau Pahile Sarkari Jaagira
+
+Suna Chaandi Gandina Daijo Paat Bhandina
+Suna Chaandi Gandina Daijo Paat Bhandina
+Jaai Katak Jaandina Jhigi Katak Chhaddina
+Ho Kaala Kote Jaagira Sadhain Bhari Jeu Ra Hajura
+Kaala Kote Jaagira Sadhain Bhari Jeu Ra Hajura
+Tai Pani Kina Do Dhaare
+A Bhanchhau Timro Chha Ra Ke Bhara
+Khoji Aau Pahile Sarkari Jaagira
+A Bhanchhau Timro Chha Ra Ke Bhara
+Khoji Aau Pahile Sarkari Jaagira
+Chhori Maagna Jaanda
+Chhori Maagna Jaanda
+Bihe Garchhu Bhanda
+Sasura Pare Do Dhaare
+Bhanchhan Timro Chha Ra Ke Bhara
+Khoji Aau Pahile Sarkari Jaagira
+A Bhanchhan Timro Chha Ra Ke Bhara
+Khoji Aau Pahile Sarkari Jaagira
+Timro Chha Ra Ke Bhara
+Khoji Aau Pahile Sarkari Jaagira
+La Bhana Timro Chha Ra Ke Bhara
+Khoji Aau Pahile Sarkari Jaagira`},
+      { songName: "Timi nai hau", image: "https://i.ytimg.com/vi/WOkY3GCY8n0/maxresdefault.jpg", lyrics: `Timi nai hau….. malai maya garne
+[ Timi nai hau ]x4
+Timi nai…. hau
+Malai khusi dine
+(Timi nai hau) x4
+Timi nai…. hau
+
+Timi nai hau
+
+Hera malai samau yo haat
+Nachhutos haamro darilo saath
+Dekhne le, dekhos… sunos…
+Hamro yo sambandha
+Paschaataap chhaina kunai yaha
+Khusi chhau hami chhau jaha
+Bhanne le bhanos… garos….
+Hamro baare kura
+
+Jati jey chha mero timi hau
+Timi nai hau
+Malai afno bhanne
+(Timi nai hau) x4
+
+Timi nai…. hau
+Timi nai…. hau
+na..na..na
+Timi nai hau….
+timi-timi-timi-timi
+Timi nai…. hau
+Timi nai…. hau`},
+      { songName: "Samarpan", image: "https://i.ytimg.com/vi/wnM16HI2HcY/maxresdefault.jpg", lyrics: `samarpan cha yo bhabisya mero
+praan bhanda pyaro mero manchelai
+bhulna sakdina timilai kahilai
+chahey jati garos bhulauna malai
+
+chahidaina aba ma timi bahek arulai
+laijau malai timro pyaro sansarma
+jaha thau nahos hami bahek arulai
+
+samarthan mero sadhai timro sath
+rahirancha jaba samma mero saas
+kahilai natutos hamro sambanda
+gahiro cha chaha gahiro maya
+
+jaba chahincha yi haath pukara malai
+hajir hunechu sadaiba timro saath
+pailama paila milai hidnechu
+
+meri mayalu oh hoo hoo
+meri mayalu
+oh yeah oh yeah
+meri mayalu oh hoo hoo
+
+khali angalo cha mero hera na
+timrai lagi biswas gara na
+samarpan cha yo bhabisya mero
+praan bhanda pyaro mero manchelai
+bhulna sakdina timilai kahilai
+chahey jati garos bhulauna malai
+
+chahidaina aba ma timi bahek arulai
+laijau malai timro pyaro sansaar ma
+jaha thau nahos hami bahek arulai
+
+meri mayalu oh hoo hoo
+meri mayalu
+oh yeah oh yeah
+
+arey yo ta esko purano geet hoina
+ho, tehi ta suna bhaneko talai, feri banako cha kya
+oi chiya le na chito bhaneko
+
+
+`},
+    ];
+
+    const params = new URLSearchParams(window.location.search);
+    const songName = params.get("songName");
+    const song = songs.find(s => s.songName === songName);
+
+    const songDetailsEl = document.getElementById("songDetails");
+
+    if (song) {
+  songDetailsEl.innerHTML = `
+    <div class="song-container">
+      <div class="left">
+        <img src="${song.image}" alt="${song.songName}">
+        <h1>${song.songName}</h1>
+      </div>
+      <div class="right">
+        <p class="lyrics">${song.lyrics}</p>
+      </div>
+    </div>
+  `;
+} else {
+  songDetailsEl.innerHTML = "<h1 class='song-not-found'>Song not found</h1>";
+}
+
+// Load theme from localStorage on page load
+if (localStorage.getItem('theme') === 'light') {
+  document.body.classList.add('light-theme');
+}
+
+  </script>
+</body>
+</html>

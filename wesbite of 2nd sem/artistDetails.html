@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artist Details</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="artistDetails">
+        <!-- Artist details will load here -->
+    </div>
+
+    <script>
+        const artists = [
+            {
+                name: "Narayan Gopal",
+                image: "https://i1.sndcdn.com/artworks-000162011489-0qxap7-t500x500.jpg",
+                bio: "Narayan Gopal Gurubacharya (4 October 1939 – 5 December 1990), known professionally as Narayan Gopal, was a popular singer and composer of Nepali music. Regarded as one of the most significant cultural icons in Nepal, he is referred to as 'Swar Samrat' (Emperor of Voice) in Nepal."
+            },
+            {
+                name: "Shushant KC",
+                image: "https://th.bing.com/th/id/OIP.pfv9AgNCU-4KCbckKYDJSAHaEK?rs=1&pid=ImgDetMain&cb=idpwebpc2",
+                bio: "Shushant KC is a contemporary Nepali singer and songwriter known for his melodious voice and modern approach to Nepali music."
+            },
+            {
+                name: "Sajjan Raj Vaidya",
+                image: "https://i.scdn.co/image/ab6761610000e5ebfb35b58efb008a08151132f5",
+                bio: "Sajjan Raj Vaidya is a popular Nepali singer-songwriter known for his soulful voice and contemporary music style."
+            },
+            {
+                name: "Bhakta Raj Acharya",
+                image: "https://3.bp.blogspot.com/-aNpRjOPfqq0/VdtEh8xV5HI/AAAAAAAABuo/BiKePV5iavA/s1600/bhaktaraj.jpg",
+                bio: "Bhakta Raj Acharya is a legendary Nepali folk singer known for his contributions to traditional Nepali music."
+            },
+            {
+                name: "Nabin K Bhattarai",
+                image: "https://i0.wp.com/www.nepallivetoday.com/wp-content/uploads/2021/06/nabin-k-bhattarai.jpg?fit=1280%2C720&ssl=1",
+                bio: "Nabin K Bhattarai is a renowned Nepali singer and composer, known for his romantic songs and melodious voice."
+            },
+            {
+                name: "Trisana Gurung",
+                image: "https://tse4.mm.bing.net/th/id/OIP.SydTLykXMo6na7ECHxgKFQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+                bio: "Trisana Gurung is a talented Nepali singer known for her beautiful voice and contributions to modern Nepali music."
+            }
+        ];
+
+        const params = new URLSearchParams(window.location.search);
+        const artistName = params.get("artistName");
+        const artist = artists.find(a => a.name === artistName);
+
+        const artistDetailsEl = document.getElementById("artistDetails");
+
+        if (artist) {
+            artistDetailsEl.innerHTML = `
+                <div class="artist-details-container">
+                    <div class="artist-image">
+                        <img src="${artist.image}" alt="${artist.name}">
+                    </div>
+                    <div class="artist-info">
+                        <h1 class="artist-name">${artist.name}</h1>
+                        <p class="artist-bio">${artist.bio}</p>
+                    </div>
+                </div>
+            `;
+        } else {
+            artistDetailsEl.innerHTML = "<h1 class='artist-not-found'>Artist not found</h1>";
+        }
+
+        // Load theme from localStorage on page load
+        if (localStorage.getItem('theme') === 'light') {
+            document.body.classList.add('light-theme');
+        }
+    </script>
+</body>
+</html>

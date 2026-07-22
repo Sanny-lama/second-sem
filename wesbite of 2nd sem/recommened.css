@@ -1,0 +1,75 @@
+.recommendations {
+  display: flex;
+  gap: 24px;
+  overflow-x: auto;
+  padding: 24px;
+  scroll-behavior: smooth;
+  background-color: var(--input-bg);
+}
+
+.rec-card {
+  flex: 0 0 auto;
+  width: 160px;
+  background: var(--secondary-bg);
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 
+   1px solid var(--border-color);
+}
+
+.rec-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3);
+}
+
+.rec-card img {
+  width: 100%;
+  display: block;
+}
+
+.rec-info {
+  padding: 8px;
+}
+
+.rec-info h4 {
+  margin: 5px 0;
+  font-size: 15px;
+  color: var(--text-color);
+}
+
+.rec-info p {
+  margin: 0;
+  font-size: 13px;
+  color: var(--link-color);
+}
+
+.recommended-title {
+  padding: 20px;
+  margin: 0;
+  color: var(--text-color);
+}
+
+
+.recommendations::-webkit-scrollbar {
+  height: 8px;
+}
+
+.recommendations::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+  border-radius: 4px;
+}
+
+.recommendations::-webkit-scrollbar-track {
+  background: var(--secondary-bg);
+}
+
+/* Light theme scrollbar adjustments */
+.light-theme .recommendations::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+}
+
+.light-theme .recommendations::-webkit-scrollbar-track {
+  background: var(--secondary-bg);
+}
